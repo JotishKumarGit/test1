@@ -1,0 +1,751 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>VedaSpice | Pure Indian Spices & Global Exports</title>
+
+	<!-- Google Fonts -->
+	<link rel="preconnect" href="https://fonts.googleapis.com" />
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+	<link
+		href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+		rel="stylesheet" />
+
+	<!-- Bootstrap 5.3 CSS -->
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+	<!-- Bootstrap Icons -->
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+	<!-- Animate.css -->
+	<link href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" rel="stylesheet" />
+	<!-- AOS Animation CSS -->
+	<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+	<!-- Custom CSS -->
+	<link rel="stylesheet" href="index.css" />
+</head>
+
+<body>
+
+	<!-- Top Header -->
+	<div class="top-header d-none d-lg-block">
+		<div class="container">
+			<div class="row align-items-center">
+				<div class="col-md-8 d-flex align-items-center gap-4">
+					<span><i class="bi bi-telephone-fill text-warning me-2"></i><a href="tel:+919876543210">+91
+							xxxxxxxxxx</a></span>
+					<span><i class="bi bi-envelope-fill text-warning me-2"></i><a
+							href="mailto:hello@xxxxxx.com">hello@xxxxxx.com</a></span>
+					<span><i class="bi bi-geo-alt-fill text-warning me-2"></i>Kochi &amp; Unjha, India</span>
+				</div>
+				<div class="col-md-4 text-end social-icons-top">
+					<a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+					<a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+					<a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+					<a href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<!-- Main Sticky Navbar -->
+	<nav class="navbar navbar-expand-lg main-navbar sticky-top">
+		<div class="container">
+			<a class="navbar-brand" href="index.html">
+				<span class="brand-badge"><i class="bi bi-flower1"></i></span>
+				Veda<span class="text-gradient">Spice</span>
+			</a>
+			<button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse"
+				data-bs-target="#mainNav">
+				<span class="navbar-toggler-icon"></span>
+			</button>
+			<div class="collapse navbar-collapse" id="mainNav">
+				<ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-1">
+					<li class="nav-item">
+						<a class="nav-link active" href="index.html">Home</a>
+					</li>
+					<li class="nav-item">
+						<a class="nav-link" href="about.html">About Us</a>
+					</li>
+					<li class="nav-item dropdown">
+						<a class="nav-link dropdown-toggle" href="product.html" role="button" data-bs-toggle="dropdown"
+							aria-expanded="false">
+							Products
+						</a>
+						<ul class="dropdown-menu dropdown-menu-modern">
+							<li><a class="dropdown-item" href="product.html#black-pepper"><i
+										class="bi bi-circle-fill text-dark" style="font-size: 0.6rem;"></i> Black
+									Pepper</a></li>
+							<li><a class="dropdown-item" href="product.html#chilli-powder"><i
+										class="bi bi-circle-fill text-danger" style="font-size: 0.6rem;"></i> Chilli
+									Powder</a></li>
+							<li><a class="dropdown-item" href="product.html#turmeric-powder"><i
+										class="bi bi-circle-fill text-warning" style="font-size: 0.6rem;"></i> Turmeric
+									Powder</a></li>
+							<li>
+								<hr class="dropdown-divider" />
+							</li>
+							<li><a class="dropdown-item fw-bold text-danger" href="product.html"><i
+										class="bi bi-grid-fill"></i> View All Spices</a></li>
+						</ul>
+					</li>
+					<li class="nav-item">
+						<a class="nav-link" href="gallery.html">Gallery</a>
+					</li>
+					<li class="nav-item">
+						<a class="nav-link" href="contact.html">Contact Us</a>
+					</li>
+				</ul>
+				<div class="d-flex">
+					<button type="button" class="btn btn-gradient" data-bs-toggle="modal"
+						data-bs-target="#quoteModal">Get a Quote <i class="bi bi-arrow-right ms-1"></i></button>
+				</div>
+			</div>
+		</div>
+	</nav>
+
+	<!-- Hero Section -->
+	<section class="hero-section">
+		<div class="hero-overlay"></div>
+		<div class="container hero-content py-5">
+			<div class="row align-items-center g-5">
+				<div class="col-lg-7">
+					<span class="hero-badge animate__animated animate__fadeInDown">100% Pure &amp; Farm-Direct</span>
+					<h1 class="hero-title animate__animated animate__fadeInUp">
+						Authentic Indian Spices Crafted for <span class="text-warning">Global Kitchens</span>
+					</h1>
+					<p class="lead text-white-50 mb-4 animate__animated animate__fadeInUp animate__delay-1s">
+						From bold Tellicherry Black Pepper to vibrant Chilli Powder and golden Curcumin-rich Turmeric,
+						we deliver lab-tested purity straight from trusted Indian farms.
+					</p>
+					<div class="d-flex flex-wrap gap-3 animate__animated animate__fadeInUp animate__delay-1s">
+						<a href="product.html" class="btn btn-gradient btn-lg">Explore Products</a>
+						<a href="about.html" class="btn btn-outline-light-custom btn-lg">Our Story</a>
+					</div>
+				</div>
+				<div class="col-lg-5" data-aos="fade-left">
+					<div class="hero-stats-card">
+						<div class="row g-4 text-center">
+							<div class="col-6 border-end border-white border-opacity-25">
+								<h2 class="text-warning mb-1">25+</h2>
+								<p class="small text-white-50 mb-0">Years of Heritage</p>
+							</div>
+							<div class="col-6">
+								<h2 class="text-warning mb-1">40+</h2>
+								<p class="small text-white-50 mb-0">Export Countries</p>
+							</div>
+							<div class="col-6 border-end border-white border-opacity-25">
+								<h2 class="text-warning mb-1">100%</h2>
+								<p class="small text-white-50 mb-0">Natural &amp; Pure</p>
+							</div>
+							<div class="col-6">
+								<h2 class="text-warning mb-1">500+</h2>
+								<p class="small text-white-50 mb-0">Partner Farms</p>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- About Section -->
+	<section class="section-padding" id="about">
+		<div class="container">
+			<div class="row align-items-center g-5">
+				<div class="col-lg-6" data-aos="fade-right">
+					<div class="position-relative">
+						<img src="https://images.unsplash.com/photo-1532336414038-cf19250c5757?auto=format&fit=crop&w=900&q=80"
+							alt="Assorted Indian Spices" class="img-fluid rounded-4 shadow-lg" />
+						<div class="bg-white p-4 rounded-4 shadow position-absolute bottom-0 end-0 m-3 d-none d-sm-block"
+							style="max-width: 240px;">
+							<h4 class="text-gradient mb-1">ISO &amp; FSSAI</h4>
+							<p class="small text-muted mb-0">Certified hygienic processing &amp; global export
+								standards.</p>
+						</div>
+					</div>
+				</div>
+				<div class="col-lg-6" data-aos="fade-left">
+					<span class="section-tag">About VedaSpice</span>
+					<h2 class="section-title">Rooted in Tradition, Driven by <span class="text-gradient">Purity &amp;
+							Quality</span></h2>
+					<p class="text-muted mb-4">
+						We partner directly with sustainable spice growers across Kerala, Andhra Pradesh, and Gujarat.
+						Every batch is cleaned, cold-ground, and lab-tested to lock in natural essential oils, vibrant
+						color, and unmistakable aroma.
+					</p>
+					<div class="row g-3 mb-4">
+						<div class="col-sm-6">
+							<div class="d-flex align-items-center gap-3">
+								<i class="bi bi-check-circle-fill text-success fs-4"></i>
+								<span class="fw-semibold">Zero Artificial Colors</span>
+							</div>
+						</div>
+						<div class="col-sm-6">
+							<div class="d-flex align-items-center gap-3">
+								<i class="bi bi-check-circle-fill text-success fs-4"></i>
+								<span class="fw-semibold">Cryogenic Grinding</span>
+							</div>
+						</div>
+						<div class="col-sm-6">
+							<div class="d-flex align-items-center gap-3">
+								<i class="bi bi-check-circle-fill text-success fs-4"></i>
+								<span class="fw-semibold">Farm-to-Table Traceability</span>
+							</div>
+						</div>
+						<div class="col-sm-6">
+							<div class="d-flex align-items-center gap-3">
+								<i class="bi bi-check-circle-fill text-success fs-4"></i>
+								<span class="fw-semibold">Global Bulk &amp; Retail</span>
+							</div>
+						</div>
+					</div>
+					<a href="about.html" class="btn btn-gradient">Discover Our Story</a>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- What We Do Section -->
+	<section class="section-padding gradient-section">
+		<div class="container position-relative">
+			<div class="text-center mx-auto mb-5" style="max-width: 680px;" data-aos="fade-up">
+				<span class="badge bg-warning text-dark rounded-pill px-3 py-2 mb-3 fw-bold">WHAT WE DO</span>
+				<h2 class="section-title text-white">End-to-End Spice Sourcing &amp; Processing</h2>
+				<p class="text-white-50">From ethical farm procurement to precision packaging, we ensure every grain
+					meets international food safety benchmarks.</p>
+			</div>
+			<div class="row g-4">
+				<div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+					<div class="glass-card">
+						<div class="icon-box gold"><i class="bi bi-seedling"></i></div>
+						<h4 class="text-white mb-3">Direct Farm Sourcing</h4>
+						<p class="text-white-50 mb-0">We work hand-in-hand with 500+ farmers, ensuring fair pricing and
+							pesticide-free cultivation practices.</p>
+					</div>
+				</div>
+				<div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+					<div class="glass-card">
+						<div class="icon-box"><i class="bi bi-shield-check"></i></div>
+						<h4 class="text-white mb-3">Precision Cleaning &amp; Lab Testing</h4>
+						<p class="text-white-50 mb-0">Multi-stage gravity separation, steam sterilization, and
+							ASTA-grade laboratory testing for every lot.</p>
+					</div>
+				</div>
+				<div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+					<div class="glass-card">
+						<div class="icon-box gold"><i class="bi bi-globe-americas"></i></div>
+						<h4 class="text-white mb-3">Global Export &amp; Private Label</h4>
+						<p class="text-white-50 mb-0">Custom retail pouches, bulk jute/PP bags, and seamless worldwide
+							logistics to 40+ countries.</p>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- Services Section -->
+	<section class="section-padding" id="services">
+		<div class="container">
+			<div class="text-center mx-auto mb-5" style="max-width: 650px;" data-aos="fade-up">
+				<span class="section-tag">Our Services</span>
+				<h2 class="section-title">Tailored Solutions for <span class="text-gradient">Every Partner</span></h2>
+			</div>
+			<div class="row g-4">
+				<div class="col-lg-3 col-md-6" data-aos="zoom-in" data-aos-delay="100">
+					<div class="modern-card p-4 text-center">
+						<div class="icon-box mx-auto"><i class="bi bi-box-seam"></i></div>
+						<h5>Bulk Wholesale</h5>
+						<p class="text-muted small mb-0">25kg &amp; 50kg moisture-proof export bags for food
+							manufacturers and distributors.</p>
+					</div>
+				</div>
+				<div class="col-lg-3 col-md-6" data-aos="zoom-in" data-aos-delay="200">
+					<div class="modern-card p-4 text-center">
+						<div class="icon-box gold mx-auto"><i class="bi bi-tags"></i></div>
+						<h5>Private Labeling</h5>
+						<p class="text-muted small mb-0">Custom-branded retail jars, zip-lock pouches, and cartons ready
+							for supermarket shelves.</p>
+					</div>
+				</div>
+				<div class="col-lg-3 col-md-6" data-aos="zoom-in" data-aos-delay="300">
+					<div class="modern-card p-4 text-center">
+						<div class="icon-box dark mx-auto"><i class="bi bi-sliders"></i></div>
+						<h5>Custom Blending</h5>
+						<p class="text-muted small mb-0">Bespoke spice blends and heat/curcumin specifications tailored
+							to your recipe.</p>
+					</div>
+				</div>
+				<div class="col-lg-3 col-md-6" data-aos="zoom-in" data-aos-delay="400">
+					<div class="modern-card p-4 text-center">
+						<div class="icon-box mx-auto"><i class="bi bi-truck"></i></div>
+						<h5>Express Logistics</h5>
+						<p class="text-muted small mb-0">Fast air and sea freight with complete phytosanitary &amp;
+							customs documentation.</p>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- Products Section -->
+	<section class="section-padding bg-white" id="products">
+		<div class="container">
+			<div class="d-flex flex-wrap justify-content-between align-items-end mb-5" data-aos="fade-up">
+				<div>
+					<span class="section-tag">Our Signature Spices</span>
+					<h2 class="section-title mb-0">Pure &amp; Aromatic <span class="text-gradient">Products</span></h2>
+				</div>
+				<a href="product.html" class="btn btn-gradient mt-3 mt-md-0">View All Products <i
+						class="bi bi-arrow-right ms-1"></i></a>
+			</div>
+
+			<div class="row g-4">
+				<!-- Black Pepper -->
+				<div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+					<div class="modern-card product-card">
+						<div class="product-img-wrap">
+							<span class="product-badge">Best Seller</span>
+							<img src="https://images.pexels.com/photos/4198714/pexels-photo-4198714.jpeg?auto=compress&cs=tinysrgb&w=800"
+								class="w-100" alt="Black Pepper" />
+						</div>
+						<div class="p-4">
+							<h4 class="mb-2">BLACK PEPPER</h4>
+							<p class="text-muted small mb-3">
+								We offer premium-quality Black Pepper sourced directly from trusted farms, delivering
+								rich aroma, strong flavor, and pure, natural freshness.
+							</p>
+							<a href="product.html#black-pepper" class="text-danger fw-bold text-decoration-none">Explore
+								Details <i class="bi bi-arrow-right"></i></a>
+						</div>
+					</div>
+				</div>
+
+				<!-- Chilli Powder -->
+				<div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+					<div class="modern-card product-card">
+						<div class="product-img-wrap">
+							<span class="product-badge">Vibrant Heat</span>
+							<img src="https://images.unsplash.com/photo-1588252303782-cb80119abd6d?auto=format&fit=crop&w=800&q=80"
+								class="w-100" alt="Chilli Powder" />
+						</div>
+						<div class="p-4">
+							<h4 class="mb-2">CHILLI POWDER</h4>
+							<p class="text-muted small mb-3">
+								We deliver pure, vibrant Chilli Powder with rich color, strong heat, and natural
+								freshness, carefully ground from premium-quality red chilies sourced directly from
+								trusted farms.
+							</p>
+							<a href="product.html#chilli-powder"
+								class="text-danger fw-bold text-decoration-none">Explore Details <i
+									class="bi bi-arrow-right"></i></a>
+						</div>
+					</div>
+				</div>
+
+				<!-- Turmeric Powder -->
+				<div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+					<div class="modern-card product-card">
+						<div class="product-img-wrap">
+							<span class="product-badge">High Curcumin</span>
+							<img src="https://images.unsplash.com/photo-1615485500704-8e990f9900f7?auto=format&fit=crop&w=800&q=80"
+								class="w-100" alt="Turmeric Powder" />
+						</div>
+						<div class="p-4">
+							<h4 class="mb-2">TURMERIC POWDER</h4>
+							<p class="text-muted small mb-3">
+								Turmeric Powder is a pure and aromatic spice known for its rich color, natural flavor,
+								and health benefits, widely used in Indian cooking and Ayurveda.
+							</p>
+							<a href="product.html#turmeric-powder"
+								class="text-danger fw-bold text-decoration-none">Explore Details <i
+									class="bi bi-arrow-right"></i></a>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- Testimonials Section -->
+	<section class="section-padding" style="background: var(--grad-soft);">
+		<div class="container">
+			<div class="text-center mx-auto mb-5" style="max-width: 650px;" data-aos="fade-up">
+				<span class="section-tag">Testimonials</span>
+				<h2 class="section-title">Trusted by <span class="text-gradient">Global Buyers</span></h2>
+			</div>
+			<div class="row g-4">
+				<div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+					<div class="testimonial-card h-100">
+						<i class="bi bi-quote quote-icon"></i>
+						<p class="text-muted my-3">"VedaSpice's Tellicherry Black Pepper has the strongest aroma we've
+							sourced in 10 years. Consistent quality in every container."</p>
+						<div class="d-flex align-items-center gap-3 mt-4">
+							<div class="rounded-circle bg-warning text-dark fw-bold d-flex align-items-center justify-content-center"
+								style="width:46px;height:46px;">MR</div>
+							<div>
+								<h6 class="mb-0">Marcus Richter</h6>
+								<small class="text-muted">Berlin Spice Imports, Germany</small>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+					<div class="testimonial-card h-100">
+						<i class="bi bi-quote quote-icon"></i>
+						<p class="text-muted my-3">"Their Chilli Powder and Turmeric Powder are vibrant, 100% natural,
+							and pass our strictest EU lab checks effortlessly."</p>
+						<div class="d-flex align-items-center gap-3 mt-4">
+							<div class="rounded-circle bg-danger text-white fw-bold d-flex align-items-center justify-content-center"
+								style="width:46px;height:46px;">SA</div>
+							<div>
+								<h6 class="mb-0">Sarah Al-Mansoor</h6>
+								<small class="text-muted">Gulf Gourmet Foods, UAE</small>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+					<div class="testimonial-card h-100">
+						<i class="bi bi-quote quote-icon"></i>
+						<p class="text-muted my-3">"From private-label packaging to on-time port delivery, VedaSpice is
+							our go-to partner for authentic Indian spices."</p>
+						<div class="d-flex align-items-center gap-3 mt-4">
+							<div class="rounded-circle bg-dark text-white fw-bold d-flex align-items-center justify-content-center"
+								style="width:46px;height:46px;">DK</div>
+							<div>
+								<h6 class="mb-0">David Kim</h6>
+								<small class="text-muted">Pacific Pantry Co., USA</small>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- FAQ Section -->
+	<section class="section-padding" id="faq">
+		<div class="container">
+			<div class="row g-5 align-items-center">
+				<div class="col-lg-5" data-aos="fade-right">
+					<span class="section-tag">FAQ</span>
+					<h2 class="section-title">Frequently Asked <span class="text-gradient">Questions</span></h2>
+					<p class="text-muted">Everything you need to know about our spice sourcing, lab certifications,
+						minimum order quantities, and global shipping.</p>
+					<a href="contact.html" class="btn btn-gradient mt-2">Ask a Question</a>
+				</div>
+				<div class="col-lg-7" data-aos="fade-left">
+					<div class="accordion accordion-modern" id="faqAccordion">
+						<div class="accordion-item">
+							<h2 class="accordion-header">
+								<button class="accordion-button" type="button" data-bs-toggle="collapse"
+									data-bs-target="#faq1">
+									Are your spices 100% natural and free from artificial colors?
+								</button>
+							</h2>
+							<div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+								<div class="accordion-body text-muted">
+									Yes! All VedaSpice products—including Black Pepper, Chilli Powder, and Turmeric
+									Powder—are 100% pure, non-GMO, and free from artificial dyes, fillers, or
+									preservatives.
+								</div>
+							</div>
+						</div>
+						<div class="accordion-item">
+							<h2 class="accordion-header">
+								<button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+									data-bs-target="#faq2">
+									Do you offer private labeling and custom packaging?
+								</button>
+							</h2>
+							<div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+								<div class="accordion-body text-muted">
+									Absolutely. We provide custom retail pouches, glass jars, and bulk 25kg/50kg export
+									bags tailored to your brand specifications.
+								</div>
+							</div>
+						</div>
+						<div class="accordion-item">
+							<h2 class="accordion-header">
+								<button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+									data-bs-target="#faq3">
+									What quality certifications do you provide for exports?
+								</button>
+							</h2>
+							<div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+								<div class="accordion-body text-muted">
+									We provide FSSAI, ISO 22000, Spices Board of India, Phytosanitary, and third-party
+									lab reports (curcumin, piperine, moisture, and microbial levels) with every
+									shipment.
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- Blog Section -->
+	<section class="section-padding bg-white" id="blog">
+		<div class="container">
+			<div class="text-center mx-auto mb-5" style="max-width: 650px;" data-aos="fade-up">
+				<span class="section-tag">Our Blog</span>
+				<h2 class="section-title">Stories from the <span class="text-gradient">Spice Farms</span></h2>
+			</div>
+			<div class="row g-4">
+				<div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+					<div class="modern-card">
+						<img src="https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=700&q=80"
+							class="w-100" style="height:210px;object-fit:cover;" alt="Harvesting Spices" />
+						<div class="p-4">
+							<small class="text-danger fw-bold">QUALITY &amp; HEALTH</small>
+							<h5 class="mt-2">Why High-Curcumin Turmeric Matters in Ayurveda</h5>
+							<p class="text-muted small">Discover how soil quality and sun-drying preserve natural
+								curcuminoids in golden turmeric.</p>
+						</div>
+					</div>
+				</div>
+				<div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+					<div class="modern-card">
+						<img src="https://images.unsplash.com/photo-1509358271058-acd22cc93898?auto=format&fit=crop&w=700&q=80"
+							class="w-100" style="height:210px;object-fit:cover;" alt="Black Peppercorns" />
+						<div class="p-4">
+							<small class="text-danger fw-bold">FARMING</small>
+							<h5 class="mt-2">The Journey of Tellicherry Black Pepper</h5>
+							<p class="text-muted small">From lush Kerala vines to global dining tables—how we grade the
+								"King of Spices."</p>
+						</div>
+					</div>
+				</div>
+				<div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+					<div class="modern-card">
+						<img src="https://images.unsplash.com/photo-1588252303782-cb80119abd6d?auto=format&fit=crop&w=700&q=80"
+							class="w-100" style="height:210px;object-fit:cover;" alt="Red Chillies" />
+						<div class="p-4">
+							<small class="text-danger fw-bold">PROCESSING</small>
+							<h5 class="mt-2">Cold Grinding: Locking in Chilli Aroma &amp; Color</h5>
+							<p class="text-muted small">Learn why low-temperature grinding keeps essential oils intact
+								without losing vibrant red color.</p>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- Contact Us Section -->
+	<section class="section-padding" id="contact" style="background: var(--grad-soft);">
+		<div class="container">
+			<div class="row g-5 align-items-center">
+				<div class="col-lg-5" data-aos="fade-right">
+					<span class="section-tag">Contact Us</span>
+					<h2 class="section-title">Let's Start a <span class="text-gradient">Conversation</span></h2>
+					<p class="text-muted mb-4">Looking for bulk spice quotes, samples, or private-label partnerships?
+						Reach out to our export team today.</p>
+					<div class="d-flex align-items-start gap-3 mb-3">
+						<div class="icon-box mb-0" style="width:48px;height:48px;font-size:1.2rem;"><i
+								class="bi bi-geo-alt-fill"></i></div>
+						<div>
+							<h6 class="mb-1">Headquarters</h6>
+							<p class="text-muted small mb-0">Spice Park Road, Kochi, Kerala 682001, India</p>
+						</div>
+					</div>
+					<div class="d-flex align-items-start gap-3 mb-3">
+						<div class="icon-box gold mb-0" style="width:48px;height:48px;font-size:1.2rem;"><i
+								class="bi bi-telephone-fill"></i></div>
+						<div>
+							<h6 class="mb-1">Phone</h6>
+							<p class="text-muted small mb-0">+91 98765 43210</p>
+						</div>
+					</div>
+					<div class="d-flex align-items-start gap-3">
+						<div class="icon-box dark mb-0" style="width:48px;height:48px;font-size:1.2rem;"><i
+								class="bi bi-envelope-fill"></i></div>
+						<div>
+							<h6 class="mb-1">Email</h6>
+							<p class="text-muted small mb-0">hello@vedaspice.com</p>
+						</div>
+					</div>
+				</div>
+				<div class="col-lg-7" data-aos="fade-left">
+					<div class="modern-card p-4 p-md-5">
+						<form class="contact-form-js">
+							<div class="alert alert-success d-none form-success-msg" role="alert">
+								Thank you! Your inquiry has been received. Our team will contact you shortly.
+							</div>
+							<div class="row g-3">
+								<div class="col-md-6">
+									<label class="form-label fw-semibold">Your Name</label>
+									<input type="text" class="form-control form-control-lg" placeholder="John Doe"
+										required />
+								</div>
+								<div class="col-md-6">
+									<label class="form-label fw-semibold">Email Address</label>
+									<input type="email" class="form-control form-control-lg"
+										placeholder="john@company.com" required />
+								</div>
+								<div class="col-md-6">
+									<label class="form-label fw-semibold">Phone Number</label>
+									<input type="tel" class="form-control form-control-lg"
+										placeholder="+1 234 567 890" />
+								</div>
+								<div class="col-md-6">
+									<label class="form-label fw-semibold">Product Interest</label>
+									<select class="form-select form-select-lg">
+										<option>Black Pepper</option>
+										<option>Chilli Powder</option>
+										<option>Turmeric Powder</option>
+										<option>All Spices / Bulk Export</option>
+									</select>
+								</div>
+								<div class="col-12">
+									<label class="form-label fw-semibold">Message</label>
+									<textarea class="form-control" rows="4"
+										placeholder="Tell us about your requirements..." required></textarea>
+								</div>
+								<div class="col-12">
+									<button type="submit" class="btn btn-gradient btn-lg w-100">Send Inquiry <i
+											class="bi bi-send ms-2"></i></button>
+								</div>
+							</div>
+						</form>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- Footer -->
+	<footer class="site-footer">
+		<div class="container">
+			<div class="row g-4">
+				<div class="col-lg-4">
+					<a class="navbar-brand text-white mb-3" href="index.html">
+						<span class="brand-badge"><i class="bi bi-flower1"></i></span>
+						Veda<span class="text-warning">Spice</span>
+					</a>
+					<p class="small text-white-50">
+						Delivering 100% pure, farm-direct Indian spices to kitchens and food brands worldwide with
+						unmatched aroma and certified quality.
+					</p>
+					<div class="social-icons-top mt-3">
+						<a href="#"><i class="bi bi-facebook"></i></a>
+						<a href="#"><i class="bi bi-instagram"></i></a>
+						<a href="#"><i class="bi bi-linkedin"></i></a>
+						<a href="#"><i class="bi bi-youtube"></i></a>
+					</div>
+				</div>
+				<div class="col-lg-2 col-md-4">
+					<h6 class="text-white mb-3">Quick Links</h6>
+					<a href="index.html" class="footer-link">Home</a>
+					<a href="about.html" class="footer-link">About Us</a>
+					<a href="product.html" class="footer-link">Products</a>
+					<a href="gallery.html" class="footer-link">Gallery</a>
+					<a href="contact.html" class="footer-link">Contact Us</a>
+				</div>
+				<div class="col-lg-3 col-md-4">
+					<h6 class="text-white mb-3">Our Spices</h6>
+					<a href="product.html#black-pepper" class="footer-link">Black Pepper</a>
+					<a href="product.html#chilli-powder" class="footer-link">Chilli Powder</a>
+					<a href="product.html#turmeric-powder" class="footer-link">Turmeric Powder</a>
+					<a href="product.html" class="footer-link">Cumin &amp; Coriander</a>
+				</div>
+				<div class="col-lg-3 col-md-4">
+					<h6 class="text-white mb-3">Contact Info</h6>
+					<p class="small text-white-50 mb-2"><i class="bi bi-geo-alt text-warning me-2"></i>Kochi, Kerala,
+						India</p>
+					<p class="small text-white-50 mb-2"><i class="bi bi-telephone text-warning me-2"></i>+91 98765 43210
+					</p>
+					<p class="small text-white-50 mb-0"><i
+							class="bi bi-envelope text-warning me-2"></i>hello@vedaspice.com</p>
+				</div>
+			</div>
+			<div class="footer-bottom text-center small text-white-50">
+				&copy; 2026 VedaSpice Exports. All Rights Reserved.
+			</div>
+		</div>
+	</footer>
+
+	<!-- Right-Side Floating Aside -->
+	<aside class="floating-aside" aria-label="Quick Contact Actions">
+		<a href="https://wa.me/919876543210" target="_blank" class="aside-btn whatsapp" title="Chat on WhatsApp"
+			aria-label="WhatsApp">
+			<i class="bi bi-whatsapp"></i>
+		</a>
+		<button type="button" class="aside-btn quote" data-bs-toggle="modal" data-bs-target="#quoteModal"
+			title="Request a Quote" aria-label="Request a Quote">
+			<i class="bi bi-file-earmark-text-fill"></i>
+		</button>
+		<a href="tel:+919876543210" class="aside-btn call" title="Call Us" aria-label="Call Us">
+			<i class="bi bi-telephone-fill"></i>
+		</a>
+		<a href="mailto:hello@vedaspice.com" class="aside-btn email" title="Email Us" aria-label="Email Us">
+			<i class="bi bi-envelope-fill"></i>
+		</a>
+	</aside>
+
+	<!-- Request Quote Modal -->
+	<div class="modal fade" id="quoteModal" tabindex="-1" aria-labelledby="quoteModalLabel" aria-hidden="true">
+		<div class="modal-dialog modal-dialog-centered">
+			<div class="modal-content border-0 rounded-4 overflow-hidden shadow-lg">
+				<div class="modal-header text-white border-0" style="background: var(--grad-primary);">
+					<h5 class="modal-title fw-bold" id="quoteModalLabel"><i class="bi bi-whatsapp me-2"></i>Request a
+						Quote</h5>
+					<button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"
+						aria-label="Close"></button>
+				</div>
+				<div class="modal-body p-4">
+					<form id="quoteModalForm">
+						<div class="mb-3">
+							<label class="form-label fw-semibold small">Full Name</label>
+							<input type="text" id="qName" class="form-control" placeholder="Enter your name" required />
+						</div>
+						<div class="row g-3 mb-3">
+							<div class="col-md-6">
+								<label class="form-label fw-semibold small">Email</label>
+								<input type="email" id="qEmail" class="form-control" placeholder="you@example.com"
+									required />
+							</div>
+							<div class="col-md-6">
+								<label class="form-label fw-semibold small">Mobile No</label>
+								<input type="tel" id="qMobile" class="form-control" placeholder="+91 98765 43210"
+									required />
+							</div>
+						</div>
+						<div class="mb-3">
+							<label class="form-label fw-semibold small">Purpose</label>
+							<select id="qPurpose" class="form-select" required>
+								<option value="Black Pepper Quote">Black Pepper Quote</option>
+								<option value="Chilli Powder Quote">Chilli Powder Quote</option>
+								<option value="Turmeric Powder Quote">Turmeric Powder Quote</option>
+								<option value="Bulk Export / Wholesale">Bulk Export / Wholesale</option>
+								<option value="Private Labeling">Private Labeling</option>
+							</select>
+						</div>
+						<div class="mb-4">
+							<label class="form-label fw-semibold small">Address</label>
+							<textarea id="qAddress" class="form-control" rows="2" placeholder="City, State, Country"
+								required></textarea>
+						</div>
+						<button type="submit" class="btn btn-gradient w-100 py-2 fw-bold">
+							<i class="bi bi-whatsapp me-2"></i>Submit &amp; Send on WhatsApp
+						</button>
+					</form>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<button id="backToTop" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
+
+	<!-- Bootstrap 5.3 JS -->
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+	<!-- AOS JS -->
+	<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+	<!-- Custom JS -->
+	<script src="index.js"></script>
+</body>
+
+</html>
