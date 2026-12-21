@@ -67,11 +67,26 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  // 4. Contact Form Submission Handler
+  // 4. Contact Form Submission Handler -> WhatsApp Redirect
   const contactForms = document.querySelectorAll('.contact-form-js');
   contactForms.forEach(form => {
     form.addEventListener('submit', (e) => {
       e.preventDefault();
+      const inputs = form.querySelectorAll('input, select, textarea');
+      const details = [];
+      inputs.forEach(input => {
+        const val = input.value.trim();
+        if (val) {
+          const label = input.closest('.col-md-6, .col-12')?.querySelector('label')?.textContent.trim() || 'Field';
+          details.push(`*${label}:* ${val}`);
+        }
+      });
+
+      if (details.length > 0) {
+        const message = `Hello Golden Orca! New Contact Inquiry:%0A%0A${encodeURIComponent(details.join('\n'))}`;
+        window.open(`https://wa.me/918983888185?text=${message}`, '_blank');
+      }
+
       const alertBox = form.querySelector('.form-success-msg');
       if (alertBox) {
         alertBox.classList.remove('d-none');
@@ -95,14 +110,14 @@ document.addEventListener('DOMContentLoaded', () => {
       const address = document.getElementById('qAddress').value.trim();
 
       const message =
-        `Hello VedaSpice! I would like to request a quote:%0A%0A` +
+        `Hello Golden Orca! I would like to request a quote:%0A%0A` +
         `*Name:* ${encodeURIComponent(name)}%0A` +
         `*Email:* ${encodeURIComponent(email)}%0A` +
         `*Mobile:* ${encodeURIComponent(mobile)}%0A` +
         `*Purpose:* ${encodeURIComponent(purpose)}%0A` +
         `*Address:* ${encodeURIComponent(address)}`;
 
-      const whatsappUrl = `https://wa.me/919876543210?text=${message}`;
+      const whatsappUrl = `https://wa.me/918983888185?text=${message}`;
       window.open(whatsappUrl, '_blank');
 
       const modalEl = document.getElementById('quoteModal');
