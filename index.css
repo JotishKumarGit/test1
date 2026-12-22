@@ -571,6 +571,13 @@ h1, h2, h3, h4, .font-display {
   100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
 }
 
+@media (max-width: 767px) {
+  .main-navbar .navbar-brand {
+    font-size: 0;
+    gap: 0;
+  }
+}
+
 @media (max-width: 576px) {
   .floating-aside {
     right: 10px;
